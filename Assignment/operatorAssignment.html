@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+ 
+    <div class="calculator-container">
+      <!-- all your inputs + buttons + answer div here -->
+      <input autofocus id="baseOfTriangle" type="number" placeholder="enter base of triangle" value="">
+    <input id="heightOfTriangle" type="number" placeholder="enter height of triangle">
+    <button onclick="areaOfTriangle ()">Area of a triangle</button>
+
+    <input autofocus id="sideOfSquare" type="number" placeholder="enter length of square side" value="">
+    <button onclick="areaOfASquare ()">Area of a Square</button>
+
+    <input autofocus id="radiusOfCircle" type="number" placeholder="enter radius of circle" value="">
+    <button onclick="areaOfACircle ()">Area of a circle</button>
+
+    <input autofocus id="lengthOfAQuadrilateral" type="number" placeholder="enter length of a quadrilateral" value="">
+    <input id="breadthOfAQuadrilateral" type="number" placeholder="enter breadth of a quadrilateral">
+    <button onclick="areaOfAQuadrilateral ()">Area of a Quadrilateral</button>
+
+    <input autofocus id="diagonal1" type="number" placeholder="enter diagonal 1" value="">
+    <input id="diagonal2" type="number" placeholder="enter diagonal 2">
+    <button onclick="areaOfRhombus ()">Area of a Rhombus</button>
+
+    <input autofocus id="base1" type="number" placeholder="enter base 1" value="">
+    <input id="base2" type="number" placeholder="enter base 2">
+    <input id="heightOfTrapezium" type="number" placeholder="enter height of the trapezium">
+    <button onclick="areaOfATrapezium ()">Area of a Trapezium</button>
+
+    <input autofocus id="baseOfParallelogram" type="number" placeholder="enter base of parallelogram" value="">
+    <input id="heightOfParallelogram" type="number" placeholder="enter height of parallelogram">
+    <button onclick="areaOfParallelogram ()">Area of a Parallelogram</button>
+
+    <input autofocus id="weightInKilograms" type="number" placeholder="enter weight in kilogram" value="">
+    <input id="heightInMeters" type="number" placeholder="enter height in meters">
+    <button onclick="bodyMassIndex ()">Calculate BMI</button>
+    </div>
+    
+    
+
+    <div id="showAnswer" style="background-color:#600 ;"> Answer would be displayed here........</div>
+  </body>
+ 
+ 
+ <script>
+    const areaOfTriangle = () => {
+      const areaOfTriangle = 0.5 * Number(baseOfTriangle.value) * Number(heightOfTriangle.value);
+      showAnswer.innerHTML = areaOfTriangle + "cm²"
+    };
+    
+
+    const areaOfASquare = () => {
+      const areaOfASquare = Number(sideOfSquare.value) ** 2;
+      showAnswer.innerHTML = areaOfASquare + "cm²"
+    };
+    
+
+    const areaOfACircle = () => {
+      const pi = 22 / 7
+      const areaOfACircle = Number(radiusOfCircle.value **2) * pi
+      showAnswer.innerHTML = ( areaOfACircle).toFixed(2) + "cm²"
+    };
+    
+
+    const areaOfAQuadrilateral = () => {
+      const areaOfAQuadrilateral =
+       Number(lengthOfAQuadrilateral.value) * Number(breadthOfAQuadrilateral.value)
+      showAnswer.innerHTML = areaOfAQuadrilateral + "cm²"
+    };
+    
+
+    const areaOfRhombus = () => {
+      const areaOfRhombus = 0.5 * Number(diagonal1.value) * Number(diagonal2.value)
+      showAnswer.innerHTML = areaOfRhombus + "cm²"
+    };
+    
+
+    const areaOfATrapezium = () => {
+      const areaOfATrapezium = 0.5 * (Number(base1.value) * Number(base2.value)) * Number(heightOfTrapezium.value)
+      showAnswer.innerHTML = areaOfATrapezium + "cm²"
+    };
+    
+
+    const areaOfParallelogram = () => {
+      const areaOfParallelogram = Number(baseOfParallelogram.value) * Number(heightOfParallelogram.value)
+      showAnswer.innerHTML = areaOfParallelogram + "cm²"
+    };
+    
+
+    const bodyMassIndex = () => {
+      const bodyMassIndex = Number(weightInKilograms.value) / Number(heightInMeters.value) ** 2;
+      showAnswer.innerHTML = (bodyMassIndex).toFixed(2) + "cm²"
+    };
+    
+  </script>
+</html>

@@ -1,0 +1,84 @@
+/* ===== Global Page Styling ===== */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #f8c8dc, #d8b7ff);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    color: #4a2040;
+  }
+  
+  /* ===== Input Styling ===== */
+  input {
+    display: block;
+    width: 280px;
+    margin: 10px auto;
+    padding: 10px 15px;
+    border: 2px solid #f3a4c8;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    background-color: #fff;
+    transition: 0.3s ease;
+  }
+  
+  input:focus {
+    border-color: #c77dff;
+    box-shadow: 0 0 8px #e4b1f8;
+  }
+  
+  /* ===== Button Styling ===== */
+  button {
+    display: block;
+    width: 280px;
+    margin: 12px auto 25px;
+    padding: 12px 15px;
+    background: linear-gradient(90deg, #f7a1c4, #d19aff);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(208, 141, 255, 0.4);
+  }
+  
+  button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #e26fa7, #b77dff);
+    box-shadow: 0 6px 12px rgba(208, 141, 255, 0.6);
+  }
+  
+  /* ===== Output Box ===== */
+  #showAnswer {
+    margin-top: 30px;
+    background: #fff;
+    color: #6a2675;
+    font-weight: 600;
+    padding: 15px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(186, 121, 255, 0.3);
+    border: 2px solid #e4b1f8;
+  }
+  
+  /* ===== Small Touches ===== */
+  button:active {
+    transform: scale(0.97);
+  }
+  
+  ::placeholder {
+    color: #b16bb1;
+  }
+  .calculator-container {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px 25px;
+    box-shadow: 0 8px 18px rgba(180, 99, 255, 0.2);
+  }
+    
